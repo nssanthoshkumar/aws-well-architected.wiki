@@ -157,7 +157,7 @@ Below is a sample question
 
 ## How to get started?
 * Check out [this page](https://aws.amazon.com/well-architected/)
-* Read the AWS Well-Architected Framework White-papers
+* Read the [AWS Well-Architected Framework White-paper](https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
 * Read the Pillar Specific Whitepapers and Technology Area Specific Lens Whitepapers (IoT, etc)
 * [WA-Tool Map](https://wa.aws.amazon.com/wat.map.en.html)
 * Read the [AWS Well-Architected Framework Guide](https://wa.aws.amazon.com/index.en.html)
