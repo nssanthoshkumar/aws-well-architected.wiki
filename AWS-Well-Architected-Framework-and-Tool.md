@@ -8,9 +8,9 @@
 Basically, it provides a way to learn, measure and improve your architecture.
 
 ## What does it provide?
-1. Pillars
-2. Design Principles
-3. Questions
+1. 5 Pillars
+2. General and Pillar Specific Design Principles
+3. Questions for each of the pillars
 
 ## Five Pillars of Well-Architected Framework
 #### **Operational Excellence Pillar**
