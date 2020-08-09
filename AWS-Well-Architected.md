@@ -42,7 +42,7 @@ For example, **Automate responses to security events:** Monitor and automaticall
 ### Pillar-Specific Design Principles
 #### Operational Excellence
 * Perform operations as code
-* Annotate documentation (link tooling & monitoring systems)
+* Annotate documentation (provide links to tooling & monitoring systems)
 * Make frequent, small, reversible changes
 * Refine operations procedures frequently
 * Anticipate failures
@@ -149,7 +149,6 @@ Below is a sample question
   * **Run Time**: such as Version 1, New Feature Release
 
 
-
 ## Benefits of AWS Well-Architected
 * Think Cloud-Natively
 * Consistent Approach to Reviewing Architectures
@@ -158,6 +157,9 @@ Below is a sample question
 
 ## How to get started?
 * Check out [this page](https://aws.amazon.com/well-architected/)
-* Start reading the AWS Well-Architected Framework White-papers
-* Start reading the Pillar Specific Whitepapers, Lens
-* Free Online Training
+* Read the AWS Well-Architected Framework White-papers
+* Read the Pillar Specific Whitepapers and Technology Area Specific Lens Whitepapers (IoT, etc)
+* [WA-Tool Map](https://wa.aws.amazon.com/wat.map.en.html)
+* Read the [AWS Well-Architected Framework Guide](https://wa.aws.amazon.com/index.en.html)
+* Practice using [Hands-On Lab](https://www.wellarchitectedlabs.com/)
+* Refer [FAQs](https://aws.amazon.com/well-architected-tool/faqs/)
