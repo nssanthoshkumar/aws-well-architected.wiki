@@ -121,7 +121,7 @@ Below is a sample question
 * Are my teams following best practice?
 * Consistent measurement?
 * Burn down risks?
-> ** Answer**
+> **Answer**
 * Review Process
 * Consistent
 
