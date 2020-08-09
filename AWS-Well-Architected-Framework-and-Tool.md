@@ -156,10 +156,12 @@ Below is a sample question
 * Visibility of Risks
 
 ## How to get started?
+* [AWS Well-Architected Virtual Workshop](https://www.youtube.com/watch?v=yb9CH3UbMbw)
 * Check out [the AWS Well-Architected Home Page](https://aws.amazon.com/well-architected/)
 * Read the [AWS Well-Architected Framework White-paper](https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
 * Read the Pillar Specific Whitepapers and Technology Area Specific Lens Whitepapers (IoT, etc)
-* [WA-Tool Map](https://wa.aws.amazon.com/wat.map.en.html)
+* [Well-Architected Questions Map](https://wa.aws.amazon.com/wat.map.en.html)
 * Read the [AWS Well-Architected Framework Guide](https://wa.aws.amazon.com/index.en.html)
+* Practice using [this tutorial](https://docs.aws.amazon.com/wellarchitected/latest/userguide/tutorial.html)
 * Practice using [Hands-On Lab](https://www.wellarchitectedlabs.com/)
 * Refer [FAQs](https://aws.amazon.com/well-architected-tool/faqs/)
