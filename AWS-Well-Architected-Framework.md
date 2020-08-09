@@ -73,11 +73,7 @@ For example, **Automate responses to security events:** Monitor and automaticall
 * Use managed services to reduce cost of ownership
 
 ## Questions
-Each questions has the below parts,
-1. Pillar area
-2. Question
-3. Context
-4. Best practices
+Below is a sample question
 ![](images/sample-question.jpg)
 
 # AWS Well-Architected Tool
