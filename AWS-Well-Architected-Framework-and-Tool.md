@@ -7,7 +7,7 @@
 4. Learn AWS best practices
 Basically, it provides a way to learn, measure and improve your architecture.
 
-## What does the AWS Well-Architect Framework consists of?
+## What does the AWS Well-Architect Framework consist of?
 1. Pillars
 2. Design Principles
 3. Questions
