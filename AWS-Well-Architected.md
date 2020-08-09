@@ -1,3 +1,5 @@
+# AWS Well Architected Framework
+
 ## Why to apply Well-Architected Framework?
 1. Build and deploy faster
 2. Lower or mitigate risks
@@ -76,6 +78,9 @@ For example, **Automate responses to security events:** Monitor and automaticall
 Below is a sample question
 ![](images/sample-question.jpg)
 
+## What is available?
+![](images/wa-resources.jpg)
+
 # AWS Well-Architected Tool
 ## Features
 * Define workloads
@@ -88,13 +93,22 @@ Below is a sample question
   * Dashboard
   * Save milestones
 
+## Intent of review
+* Working together to improve (Not an audit)
+* Pragmatic proven advice (Not architecture astronauts)
+* Through lifecycle (Not a one-time check)
+
+## Suggestions
+* Start using it from the design phase. Earlier is better
+* Review all the questions to avoid bad decisions
+* Most workloads can be improved with this tool
+
 ## Customer Use Cases
-### Q: Learning best practices for the cloud
+### Question: Learning best practices for the cloud
 * How do I architect for the cloud?
 * Being constrained by on-premises assumptions
 * So many resources, where to start?
 * How do I know if I have done something wrong?
-
 >**Answer**  
 * Learn AWS Best Practice
 * Transition to cloud native
@@ -102,7 +116,7 @@ Below is a sample question
 * Identify improvments
 * Inform future architectures
 
-### Q: Technology governance
+### Question: Technology governance
 * Ready to go into production?
 * Are my teams following best practice?
 * Consistent measurement?
@@ -111,7 +125,7 @@ Below is a sample question
 * Review Process
 * Consistent
 
-### Q: Portfolio management
+### Question: Portfolio management
 * Where is my inventory of workloads?
 * What decisions did I make in each?
 * What risks are in each?
@@ -133,6 +147,8 @@ Below is a sample question
 * Use **milestones** to record progress
   * **Design Time** such as Original Design, Design Review, Pre Go-Live
   * **Run Time**: such as Version 1, New Feature Release
+
+
 
 ## Benefits of AWS Well-Architected
 * Think Cloud-Natively
