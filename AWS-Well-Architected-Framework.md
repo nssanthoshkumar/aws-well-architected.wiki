@@ -1,11 +1,14 @@
-# AWS Well-Architected Framework
-
 ## Why to apply Well-Architected Framework?
 1. Build and deploy faster
 2. Lower or mitigate risks
 3. Make informed decisions
 4. Learn AWS best practices
 Basically, it provides a way to learn, measure and improve your architecture.
+
+## What does the AWS Well-Architect Framework consists of?
+1. Pillars
+2. Design Principles
+3. Questions
 
 ## Five Pillars of Well-Architected Framework
 #### **Operational Excellence Pillar**
@@ -69,6 +72,13 @@ For example, **Automate responses to security events:** Monitor and automaticall
 * Analyze and attribute expenditure
 * Use managed services to reduce cost of ownership
 
+## Questions
+Each questions has the below parts,
+1. Pillar area
+2. Question
+3. Context
+4. Best practices
+![](images/sample-question.jpg)
 
 # AWS Well-Architected Tool
 ## Features
