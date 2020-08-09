@@ -42,7 +42,7 @@ For example, **Automate responses to security events:** Monitor and automaticall
 ### Pillar-Specific Design Principles
 #### Operational Excellence
 * Perform operations as code
-* Annotate documentation (provide links to tooling & monitoring systems)
+* Annotate documentation (tooling & monitoring systems auto feed data)
 * Make frequent, small, reversible changes
 * Refine operations procedures frequently
 * Anticipate failures
